@@ -1,13 +1,16 @@
-## 👋 About Me
 
-Hi! I'm Noval Joeliawan, a Software Development student
-who is passionate about Web Development, Robotics, and IoT.
+# Hi, I'm Noval Joeliawan 👋
 
-- 🌱 Currently learning Laravel and JavaScript.
-- 💻 Interested in Web Development and Robotics.
-- 🤖 Exploring IoT projects with ESP32.
-- 🎯 Always learning and building something new.
+### Software Development Student | Web Developer | Robotics & IoT Enthusiast
 
+I'm a Software Development student passionate about programming, web development, and technology. I enjoy learning new things, exploring technologies, and building projects that solve real-world problems.
+
+- 💻 Interested in Web Development and Software Engineering.
+- 🌱 Currently learning JavaScript and Laravel.
+- 🤖 Exploring Robotics and IoT using ESP32.
+- 🚀 Always learning and building something new.
+
+---
 
 ## 💻 Tech Stack
 
@@ -22,10 +25,40 @@ who is passionate about Web Development, Robotics, and IoT.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Laragon](https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge&logo=laragon&logoColor=white)
 ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
-![Wokwi](https://img.shields.io/badge/Wokwi-2D3748?style=for-the-badge&logo=wokwi&logoColor=white)
-![Blynk](https://img.shields.io/badge/Blynk-23C48E?style=for-the-badge&logo=blynk&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Laragon](https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge&logo=laragon&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Blynk](https://img.shields.io/badge/Blynk-23C48E?style=for-the-badge&logo=blynk&logoColor=white)
+![Wokwi](https://img.shields.io/badge/Wokwi-2D3748?style=for-the-badge&logo=wokwi&logoColor=white)
 
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Noval-Joeliawan&show_icons=true&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Noval-Joeliawan&layout=compact&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Noval-Joeliawan&hide_border=true" />
+</p>
+
+---
+
+## 📜 Certificates
+
+- **Belajar Dasar Pemrograman JavaScript** — Dicoding Indonesia
+
+---
+
+## 📫 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Noval-Joeliawan)
+
+---
+
+<p align="center">
+  <i>"Keep learning, keep building, and never stop exploring."</i>
+</p>
