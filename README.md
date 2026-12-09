@@ -1,3 +1,13 @@
+## 👋 About Me
+
+Hi! I'm Noval Joeliawan, a Software Development student
+who is passionate about Web Development, Robotics, and IoT.
+
+- 🌱 Currently learning Laravel and JavaScript.
+- 💻 Interested in Web Development and Robotics.
+- 🤖 Exploring IoT projects with ESP32.
+- 🎯 Always learning and building something new.
+
 
 ## 💻 Tech Stack
 
